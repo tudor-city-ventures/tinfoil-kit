@@ -74,7 +74,7 @@
    "title": "Offline maps",
    "why": "Street maps, address search and driving or walking directions for your region.",
    "source": "https://www.openstreetmap.org/",
-   "bytes": 16804303269,
+   "bytes": 16987404508,
    "estimated": false,
    "presets": [
     "essentials",
