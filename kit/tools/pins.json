@@ -36,16 +36,16 @@
   "sha256": "fcd01ed2b93e9a68632c7863c83b9f66bf64406a66357be1df7b8b75596f3e45"
  },
  "llama.cpp-linux-x64": {
-  "version": "b13007",
-  "sha256": "4370a434692765106f6be3f57992286e4193bd868c282ee99e82a6b2c7275379"
+  "version": "b13171",
+  "sha256": "40233e459624654c2d05cc4e43df51c3072be4ac255e3d83e69380fe1a2708b0"
  },
  "llama.cpp-macos-arm64": {
-  "version": "b13007",
-  "sha256": "0b1f700ab0f40d4f147078c601a772503c4b70c02e93bff38b697917c6bbb60d"
+  "version": "b13171",
+  "sha256": "2aabc6be47f7287c30c734c6af2118a765b8e1db17bde84af3a34c134561d84b"
  },
  "llama.cpp-windows-x64": {
-  "version": "b13007",
-  "sha256": "ee8d80dd6574c042df8693a0c2a4e872eae0fa4b11f7650fe1e3d6b8782d3db0"
+  "version": "b13171",
+  "sha256": "71436f810fce3195ce5f90603184cc14da31f5401c60d1624ef8c723ff74a0cd"
  },
  "maplibre-gl": {
   "version": "5.24.1",
