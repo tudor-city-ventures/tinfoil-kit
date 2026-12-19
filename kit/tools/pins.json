@@ -36,20 +36,20 @@
   "sha256": "fcd01ed2b93e9a68632c7863c83b9f66bf64406a66357be1df7b8b75596f3e45"
  },
  "llama.cpp-linux-x64": {
-  "version": "b13171",
-  "sha256": "40233e459624654c2d05cc4e43df51c3072be4ac255e3d83e69380fe1a2708b0"
+  "version": "b13509",
+  "sha256": "e80180d43a56a8738a19e8dbf65b8c756c598636fa4f8506db2372d3f8c75976"
  },
  "llama.cpp-macos-arm64": {
-  "version": "b13171",
-  "sha256": "2aabc6be47f7287c30c734c6af2118a765b8e1db17bde84af3a34c134561d84b"
+  "version": "b13509",
+  "sha256": "f74ac1ef6a936a72ed52b052b1c591a5ac4b015151e156dab7533e1f475aa8ec"
  },
  "llama.cpp-windows-x64": {
-  "version": "b13171",
-  "sha256": "71436f810fce3195ce5f90603184cc14da31f5401c60d1624ef8c723ff74a0cd"
+  "version": "b13509",
+  "sha256": "fbdabf5d274fbe12c07889863cd2267541ad914fb8142863cd62eddb5ce8e72e"
  },
  "maplibre-gl": {
-  "version": "5.24.1",
-  "sha256": "b84d7fdf7fba5922fd3fff9a92733936c7a03b99165afc6c84f41c311bdbfa9d"
+  "version": "5.24.2",
+  "sha256": "9acd4870b0f816917054f45f2a8bf9525712a04bd3c1f75ed1c48a8ec0d1c00b"
  },
  "photon": {
   "version": "1.0.1",
