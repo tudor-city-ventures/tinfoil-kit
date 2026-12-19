@@ -74,7 +74,7 @@
    "title": "Offline maps",
    "why": "Street maps, address search and driving or walking directions for your region.",
    "source": "https://www.openstreetmap.org/",
-   "bytes": 17007411091,
+   "bytes": 16891156622,
    "estimated": false,
    "presets": [
     "essentials",
@@ -265,7 +265,7 @@
    "title": "iFixit",
    "why": "Step-by-step repair guides for phones, appliances, cars and tools.",
    "source": "https://www.ifixit.com/",
-   "bytes": 3570696192,
+   "bytes": 4261438464,
    "estimated": false,
    "presets": [
     "essentials",
@@ -380,7 +380,7 @@
    "title": "Wikivoyage",
    "why": "Travel guides for places you might need to go.",
    "source": "https://en.wikivoyage.org/",
-   "bytes": 1071169536,
+   "bytes": 1081021440,
    "estimated": false,
    "presets": [
     "recommended",
