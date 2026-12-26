@@ -74,7 +74,7 @@
    "title": "Offline maps",
    "why": "Street maps, address search and driving or walking directions for your region.",
    "source": "https://www.openstreetmap.org/",
-   "bytes": 16891156622,
+   "bytes": 17040019628,
    "estimated": false,
    "presets": [
     "essentials",
@@ -89,7 +89,7 @@
    "title": "WikiMed",
    "why": "A medical encyclopedia: conditions, drugs, procedures.",
    "source": "https://mdwiki.org/",
-   "bytes": 2302838784,
+   "bytes": 2302838768,
    "estimated": false,
    "presets": [
     "essentials",
@@ -104,7 +104,7 @@
    "title": "Field medicine books",
    "why": "First aid and medicine for when help is far away.",
    "source": null,
-   "bytes": 70179840,
+   "bytes": 70179585,
    "estimated": false,
    "presets": [
     "essentials",
@@ -119,7 +119,7 @@
    "title": "Military medicine",
    "why": "Trauma care manuals from the US military.",
    "source": "https://irp.fas.org/doddir/milmed",
-   "bytes": 64986112,
+   "bytes": 64986090,
    "estimated": false,
    "presets": [
     "essentials",
@@ -134,7 +134,7 @@
    "title": "MedlinePlus",
    "why": "Plain-language guides to illnesses, tests and medicines, from the US National Library of Medicine.",
    "source": "https://medlineplus.gov/",
-   "bytes": 1944841216,
+   "bytes": 1944841111,
    "estimated": false,
    "presets": [
     "recommended",
@@ -148,7 +148,7 @@
    "title": "CDC Travelers' Health",
    "why": "The CDC's guide to diseases, vaccines and safe food and water.",
    "source": "https://wwwnc.cdc.gov/travel",
-   "bytes": 178327552,
+   "bytes": 178326622,
    "estimated": false,
    "presets": [
     "recommended",
@@ -162,7 +162,7 @@
    "title": "Post-disaster guides",
    "why": "Shelter, sanitation and recovery after a disaster.",
    "source": null,
-   "bytes": 644666368,
+   "bytes": 644665513,
    "estimated": false,
    "presets": [
     "essentials",
@@ -177,7 +177,7 @@
    "title": "Water treatment",
    "why": "How to find, filter and disinfect drinking water.",
    "source": null,
-   "bytes": 20925440,
+   "bytes": 20924451,
    "estimated": false,
    "presets": [
     "essentials",
@@ -192,7 +192,7 @@
    "title": "Food preparation",
    "why": "Storing, preserving and cooking food without power.",
    "source": null,
-   "bytes": 97822720,
+   "bytes": 97822565,
    "estimated": false,
    "presets": [
     "essentials",
@@ -207,7 +207,7 @@
    "title": "Knots",
    "why": "Illustrated knots for rope, tarps and rescue.",
    "source": null,
-   "bytes": 27945984,
+   "bytes": 27945133,
    "estimated": false,
    "presets": [
     "essentials",
@@ -222,7 +222,7 @@
    "title": "Ready.gov",
    "why": "FEMA's guides for every kind of emergency.",
    "source": "https://www.ready.gov/",
-   "bytes": 2063895552,
+   "bytes": 2063895408,
    "estimated": false,
    "presets": [
     "essentials",
@@ -251,7 +251,7 @@
    "title": "Learning Self-Reliance",
    "why": "Videos on homesteading, beekeeping and getting ready for emergencies.",
    "source": null,
-   "bytes": 3974044672,
+   "bytes": 3974048702,
    "estimated": false,
    "presets": [
     "recommended",
@@ -265,7 +265,7 @@
    "title": "iFixit",
    "why": "Step-by-step repair guides for phones, appliances, cars and tools.",
    "source": "https://www.ifixit.com/",
-   "bytes": 4261438464,
+   "bytes": 4261438116,
    "estimated": false,
    "presets": [
     "essentials",
@@ -280,7 +280,7 @@
    "title": "Appropedia",
    "why": "Off-grid and low-tech solutions: solar, water, building.",
    "source": "https://www.appropedia.org/",
-   "bytes": 581642240,
+   "bytes": 581641351,
    "estimated": false,
    "presets": [
     "essentials",
@@ -295,7 +295,7 @@
    "title": "CD3WD",
    "why": "Over 900 practical manuals on farming, water, health and building, from aid groups.",
    "source": "http://www.cd3wdproject.org/",
-   "bytes": 572638208,
+   "bytes": 572637480,
    "estimated": false,
    "presets": [
     "recommended",
@@ -309,7 +309,7 @@
    "title": "Energypedia",
    "why": "Solar panels, batteries and small power systems.",
    "source": "https://energypedia.info/",
-   "bytes": 722590720,
+   "bytes": 722590405,
    "estimated": false,
    "presets": [
     "recommended",
@@ -323,7 +323,7 @@
    "title": "US Army publications",
    "why": "Field manuals on survival, first aid, navigation and more.",
    "source": "https://armypubs.army.mil/",
-   "bytes": 8232397824,
+   "bytes": 8232396997,
    "estimated": false,
    "presets": [
     "recommended",
@@ -337,7 +337,7 @@
    "title": "Wikipedia, with images",
    "why": "All of English Wikipedia. The reference for nearly any question.",
    "source": "https://en.wikipedia.org/",
-   "bytes": 127418088448,
+   "bytes": 127418087648,
    "estimated": false,
    "presets": [
     "essentials",
@@ -352,7 +352,7 @@
    "title": "Wiktionary",
    "why": "A full dictionary and thesaurus.",
    "source": "https://en.wiktionary.org/",
-   "bytes": 14847562752,
+   "bytes": 14847562421,
    "estimated": false,
    "presets": [
     "recommended",
@@ -366,7 +366,7 @@
    "title": "Wikibooks",
    "why": "Open textbooks and how-tos.",
    "source": "https://en.wikibooks.org/",
-   "bytes": 4739740672,
+   "bytes": 4739739728,
    "estimated": false,
    "presets": [
     "recommended",
@@ -380,7 +380,7 @@
    "title": "Wikivoyage",
    "why": "Travel guides for places you might need to go.",
    "source": "https://en.wikivoyage.org/",
-   "bytes": 1081021440,
+   "bytes": 1081020568,
    "estimated": false,
    "presets": [
     "recommended",
@@ -394,7 +394,7 @@
    "title": "Wikiversity",
    "why": "Free courses and study guides on hundreds of subjects.",
    "source": "https://en.wikiversity.org/",
-   "bytes": 2110168064,
+   "bytes": 2110167855,
    "estimated": false,
    "presets": [
     "recommended",
@@ -408,7 +408,7 @@
    "title": "LibreTexts Medicine",
    "why": "College textbooks on anatomy, nursing, pharmacology and more.",
    "source": "https://med.libretexts.org/",
-   "bytes": 1192567808,
+   "bytes": 1192567339,
    "estimated": false,
    "presets": [
     "recommended",
@@ -422,7 +422,7 @@
    "title": "LibreTexts Biology",
    "why": "College biology textbooks, from cells to ecosystems.",
    "source": "https://bio.libretexts.org/",
-   "bytes": 2240947200,
+   "bytes": 2240946728,
    "estimated": false,
    "presets": [
     "recommended",
@@ -436,7 +436,7 @@
    "title": "LibreTexts Chemistry",
    "why": "College chemistry textbooks, general to organic.",
    "source": "https://chem.libretexts.org/",
-   "bytes": 2182917120,
+   "bytes": 2182916266,
    "estimated": false,
    "presets": [
     "recommended",
@@ -450,7 +450,7 @@
    "title": "LibreTexts Engineering",
    "why": "Engineering textbooks: circuits, materials, mechanics.",
    "source": "https://eng.libretexts.org/",
-   "bytes": 678394880,
+   "bytes": 678394631,
    "estimated": false,
    "presets": [
     "recommended",
@@ -464,7 +464,7 @@
    "title": "LibreTexts Physics",
    "why": "College physics textbooks.",
    "source": "https://phys.libretexts.org/",
-   "bytes": 559554560,
+   "bytes": 559554453,
    "estimated": false,
    "presets": [
     "recommended",
@@ -478,7 +478,7 @@
    "title": "LibreTexts Earth Science",
    "why": "Geology, weather and climate textbooks.",
    "source": "https://geo.libretexts.org/",
-   "bytes": 1188117504,
+   "bytes": 1188116861,
    "estimated": false,
    "presets": [
     "recommended",
@@ -492,7 +492,7 @@
    "title": "LibreTexts Math",
    "why": "Math textbooks from arithmetic to calculus and statistics.",
    "source": "https://math.libretexts.org/",
-   "bytes": 830646272,
+   "bytes": 830646230,
    "estimated": false,
    "presets": [
     "recommended",
@@ -506,7 +506,7 @@
    "title": "Home improvement Q&A",
    "why": "Plumbing, wiring, heating and repairs around the house.",
    "source": "https://diy.stackexchange.com/",
-   "bytes": 2086025216,
+   "bytes": 2086024326,
    "estimated": false,
    "presets": [
     "recommended",
@@ -520,7 +520,7 @@
    "title": "Gardening Q&A",
    "why": "Growing food, plant problems and soil, answered by gardeners.",
    "source": "https://gardening.stackexchange.com/",
-   "bytes": 933097472,
+   "bytes": 933097375,
    "estimated": false,
    "presets": [
     "recommended",
@@ -534,7 +534,7 @@
    "title": "Cooking Q&A",
    "why": "Food safety, substitutions and techniques, answered by cooks.",
    "source": "https://cooking.stackexchange.com/",
-   "bytes": 238098432,
+   "bytes": 238098128,
    "estimated": false,
    "presets": [
     "recommended",
@@ -548,7 +548,7 @@
    "title": "Outdoors Q&A",
    "why": "Camping, hiking, navigation and wilderness safety.",
    "source": "https://outdoors.stackexchange.com/",
-   "bytes": 141820928,
+   "bytes": 141820374,
    "estimated": false,
    "presets": [
     "recommended",
@@ -562,7 +562,7 @@
    "title": "Electronics Q&A",
    "why": "Circuits, batteries, solar and fixing electronics.",
    "source": "https://electronics.stackexchange.com/",
-   "bytes": 4261398528,
+   "bytes": 4261397539,
    "estimated": false,
    "presets": [
     "recommended",
@@ -576,7 +576,7 @@
    "title": "Amateur radio Q&A",
    "why": "Ham radio licenses, antennas and emergency communication.",
    "source": "https://ham.stackexchange.com/",
-   "bytes": 77109248,
+   "bytes": 77108284,
    "estimated": false,
    "presets": [
     "recommended",
@@ -590,7 +590,7 @@
    "title": "Car repair Q&A",
    "why": "Diagnosing and fixing cars, answered by mechanics.",
    "source": "https://mechanics.stackexchange.com/",
-   "bytes": 341672960,
+   "bytes": 341672133,
    "estimated": false,
    "presets": [
     "recommended",
@@ -604,7 +604,7 @@
    "title": "Bicycle repair Q&A",
    "why": "Keeping a bike running when it's your only way around.",
    "source": "https://bicycles.stackexchange.com/",
-   "bytes": 499255296,
+   "bytes": 499254876,
    "estimated": false,
    "presets": [
     "recommended",
@@ -618,7 +618,7 @@
    "title": "Sustainable living Q&A",
    "why": "Saving energy and water, composting, living on less.",
    "source": "https://sustainability.stackexchange.com/",
-   "bytes": 27687936,
+   "bytes": 27687333,
    "estimated": false,
    "presets": [
     "recommended",
@@ -632,7 +632,7 @@
    "title": "Medical sciences Q&A",
    "why": "How the body, diseases and medicines work.",
    "source": "https://medicalsciences.stackexchange.com/",
-   "bytes": 60660736,
+   "bytes": 60659941,
    "estimated": false,
    "presets": [
     "recommended",
@@ -646,7 +646,7 @@
    "title": "Survivor Library",
    "why": "Historical how-to books on farming, tools and trades.",
    "source": "https://www.survivorlibrary.com/",
-   "bytes": 220347600896,
+   "bytes": 220347600505,
    "estimated": false,
    "presets": [
     "everything"
@@ -658,7 +658,7 @@
    "title": "Khan Academy",
    "why": "Video lessons for school-age kids.",
    "source": "https://www.khanacademy.org/",
-   "bytes": 180007048192,
+   "bytes": 180007047736,
    "estimated": false,
    "presets": [
     "everything"
@@ -670,7 +670,7 @@
    "title": "All of Project Gutenberg",
    "why": "Every English public-domain book.",
    "source": "https://www.gutenberg.org/",
-   "bytes": 221251591168,
+   "bytes": 221251590584,
    "estimated": false,
    "presets": [
     "everything"
