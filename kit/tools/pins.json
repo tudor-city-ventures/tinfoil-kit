@@ -24,28 +24,28 @@
   "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1"
  },
  "kiwix-tools-linux-x64": {
-  "version": "3.8.2",
-  "sha256": "b0ae98dd344aa0469a15ab42feff6d5aafb79541a82fb4e2647c74b073123815"
+  "version": "4.0.0",
+  "sha256": "15c1737f506181916b5c1785eec82b0ebb8f0a8b0fece821de2e25d3c83128e5"
  },
  "kiwix-tools-macos-arm64": {
-  "version": "3.8.2",
-  "sha256": "5c64d43176627e558a117146b02ea36b7da2b0cd3a332cbff075cde05d9585f9"
+  "version": "4.0.0",
+  "sha256": "05517a349f61a4166e8311ed2c7dff067e9055d6c91016c8e10918e4be1f4af9"
  },
  "kiwix-tools-windows-x64": {
-  "version": "3.8.1",
-  "sha256": "fcd01ed2b93e9a68632c7863c83b9f66bf64406a66357be1df7b8b75596f3e45"
+  "version": "4.0.0",
+  "sha256": "cb825b9207b59932787901fed21f9dae3af0aaef98e61d3dfba27d8f98bad168"
  },
  "llama.cpp-linux-x64": {
-  "version": "b13509",
-  "sha256": "e80180d43a56a8738a19e8dbf65b8c756c598636fa4f8506db2372d3f8c75976"
+  "version": "b13721",
+  "sha256": "ccf4c5691d82352832cb7db4f019e2dac875ad92654ce5b706ad89db42bb3e01"
  },
  "llama.cpp-macos-arm64": {
-  "version": "b13509",
-  "sha256": "f74ac1ef6a936a72ed52b052b1c591a5ac4b015151e156dab7533e1f475aa8ec"
+  "version": "b13721",
+  "sha256": "0eda63d9a9d1753cde83c7441f32f4dab3d63b7834a1c58cfa5655a7eebfeb3b"
  },
  "llama.cpp-windows-x64": {
-  "version": "b13509",
-  "sha256": "fbdabf5d274fbe12c07889863cd2267541ad914fb8142863cd62eddb5ce8e72e"
+  "version": "b13721",
+  "sha256": "3f70ff3e095674ff18579206c09eaf1a19f662b59fdea535fca6d7a589bdc2f5"
  },
  "maplibre-gl": {
   "version": "5.24.2",
