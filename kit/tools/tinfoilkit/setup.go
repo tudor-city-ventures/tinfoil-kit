@@ -778,6 +778,13 @@ func checkRelease(fresh string) error {
 // retry. Windows won't replace a program that's running, but lets it be renamed, so it's renamed aside first and
 // removed the next time the kit runs.
 func installRelease(app, fresh string) error {
+	// On an exFAT drive, macOS deletes a file's "._" companion with the file, so it can be gone before its turn.
+	drop := func(p string) error {
+		if err := removeFile(p); err != nil && !errors.Is(err, os.ErrNotExist) {
+			return err
+		}
+		return nil
+	}
 	var files []string
 	filepath.WalkDir(fresh, func(p string, d os.DirEntry, err error) error {
 		if err == nil && d.Type().IsRegular() {
@@ -822,18 +829,20 @@ func installRelease(app, fresh string) error {
 		switch {
 		case isDir(p):
 			if emptyDir(p) {
-				if err := os.Remove(p); err != nil {
+				if err := drop(p); err != nil {
 					return err
 				}
 			}
 		case !keep[rel] && !(windows && rel == me+".old"):
-			if err := os.Remove(p); err != nil {
+			if err := drop(p); err != nil {
 				return err
 			}
 		}
 	}
 	return nil
 }
+
+var removeFile = os.Remove // for tests
 
 // kitGithub asks the kit's own GitHub repo. nil if GitHub has no such thing; exits if it can't be reached or makes no
 // sense.

@@ -692,7 +692,7 @@ func authHeaders(url string) [][2]string {
 
 var curlStatus = regexp.MustCompile(`error: (\d{3})`)
 
-// curlGet fetches url with curl once (args can have curl ask again itself), with curl's exit code and what failed.
+// curlGet fetches url with curl once, with curl's exit code and what failed.
 func curlGet(url string, timeout int, args []string, headers [][2]string) ([]byte, int, *httpError) {
 	if timeout == 0 {
 		timeout = 120
@@ -775,13 +775,19 @@ func httpGet(url string, timeout int, saveHeaders string, headers ...[2]string) 
 }
 
 // localGet asks one of the kit's own servers, as ./kit test does. One that's still starting answers 503 for a while,
-// and the test asks again itself, so this asks only after a hiccup, as curl does, and never waits long.
+// and the test asks again itself, so this asks only a few times more, and never waits long. It does that itself:
+// with --retry, the curl in macOS 27.3 can say a request worked when it failed.
 func localGet(url string, timeout int) ([]byte, error) {
-	data, _, err := curlGet(url, timeout, []string{"--retry", "3", "--retry-delay", "2"}, nil)
-	if err != nil {
-		return nil, err
+	for tries := 0; ; tries++ {
+		data, rc, err := curlGet(url, timeout, nil, nil)
+		if err == nil {
+			return data, nil
+		}
+		if tries == len(retryWaits) || !retries(rc, err.status) && err.status != 503 {
+			return nil, err
+		}
+		sleep(retryWaits[tries])
 	}
-	return data, nil
 }
 
 func localJSON(url string) (any, error) {

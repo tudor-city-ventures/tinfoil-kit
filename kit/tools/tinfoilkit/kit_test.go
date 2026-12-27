@@ -2553,3 +2553,48 @@ func TestMacDisk(t *testing.T) {
 		t.Errorf("diskutil info: %v", info)
 	}
 }
+
+// macOS on an exFAT drive: deleting a file or folder takes its "._" companion too.
+func TestInstallReleaseOnExFAT(t *testing.T) {
+	defer func() { removeFile = os.Remove }()
+	removeFile = func(p string) error {
+		os.Remove(filepath.Join(filepath.Dir(p), "._"+filepath.Base(p)))
+		return os.Remove(p)
+	}
+	dir := t.TempDir()
+	app, fresh := filepath.Join(dir, "app"), filepath.Join(dir, "fresh")
+	for p, text := range map[string]string{"app/kit": "old", "app/._kit": "x", "app/tests/fakes/a.py": "x", "app/tests/._fakes": "x",
+		"app/tests/fakes/._a.py": "x", "app/._tests": "x", "fresh/kit": "new"} {
+		p = filepath.Join(dir, filepath.FromSlash(p))
+		os.MkdirAll(filepath.Dir(p), 0o755)
+		os.WriteFile(p, []byte(text), 0o644)
+	}
+	if err := installRelease(app, fresh); err != nil {
+		t.Fatal(err)
+	}
+	left, _ := os.ReadDir(app)
+	if text, _ := os.ReadFile(filepath.Join(app, "kit")); len(left) != 1 || string(text) != "new" {
+		t.Errorf("after the update: %v, kit is %q", left, text)
+	}
+}
+
+func TestLocalGet(t *testing.T) {
+	defer func(w []time.Duration) { retryWaits = w }(retryWaits)
+	retryWaits = []time.Duration{0, 0, 0}
+	asked, bad := 0, 2
+	web := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if asked++; asked <= bad {
+			w.WriteHeader(503)
+			return
+		}
+		io.WriteString(w, "ready")
+	}))
+	defer web.Close()
+	if data, err := localGet(web.URL, 5); err != nil || string(data) != "ready" || asked != 3 {
+		t.Errorf("a server still starting: %q, %v after %d requests", data, err, asked)
+	}
+	asked, bad = 0, 99
+	if data, err := localGet(web.URL, 5); err == nil || asked != 4 {
+		t.Errorf("a server that never starts: %q, no error after %d requests", data, asked)
+	}
+}

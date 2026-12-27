@@ -2084,7 +2084,8 @@ func cmdTest(root string, a *cliArgs) {
 				v, _ := localJSON(fmt.Sprintf("http://127.0.0.1:%d/v1/models", lport))
 				var listed []any
 				var shown []string
-				for _, m := range v.(*obj).objs("data") {
+				o, _ := v.(*obj)
+				for _, m := range o.objs("data") {
 					listed = append(listed, m.get("id"))
 					shown = append(shown, pyStr(m.get("id")))
 				}
