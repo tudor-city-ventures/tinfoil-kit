@@ -16,13 +16,13 @@
    ]
   },
   {
-   "id": "Qwen3.8-27B",
+   "id": "Muse-Glimmer-1.5-30B",
    "group": "AI models",
-   "title": "Qwen 3.8 27B",
-   "why": "A second opinion from a different lab. Slower, but strong.",
-   "source": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
-   "bytes": 17491867232,
-   "estimated": false,
+   "title": "Muse Glimmer 1.5",
+   "why": "A second opinion from Meta. Slower, but strong. Reads photos.",
+   "source": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "bytes": 17800000000,
+   "estimated": true,
    "presets": [
     "recommended",
     "everything"

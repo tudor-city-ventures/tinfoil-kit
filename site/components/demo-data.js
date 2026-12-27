@@ -2,7 +2,7 @@
 // books, sample notes and a sample town with its streets. Nothing here comes from a model, a book or a map server.
 // Medical answers follow the kit's own rule (kit/tools/portal.html, SYSTEM): warning signs first, no doses.
 
-export const MODELS = ["Inkling-2-Mini", "Qwen3.8-27B", "Gemma-4-26B-A4B", "Gemma-4-12B", "Gemma-4-E4B"];
+export const MODELS = ["Inkling-2-Mini", "Muse-Glimmer-1.5-30B", "Gemma-4-26B-A4B", "Gemma-4-12B", "Gemma-4-E4B"];
 
 // The books, in the kit page's groups (classify in kit/tools/portal.html), with the summaries the kit builder gives them.
 export const BOOKS = [

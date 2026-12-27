@@ -574,7 +574,7 @@ tools/tinfoilkit/build.sh verify SHA256SUMS`}
                   <tr>
                     <td>32&nbsp;GB or more</td>
                     <td>
-                      Inkling 2 Mini, the default (18&nbsp;GB). Qwen3.8 27B and Gemma 4 26B fit too, for a second
+                      Inkling 2 Mini, the default (18&nbsp;GB). Muse Glimmer 1.5 and Gemma 4 26B fit too, for a second
                       opinion.
                     </td>
                   </tr>
@@ -772,9 +772,9 @@ tools/tinfoilkit/build.sh verify SHA256SUMS`}
               </li>
             </ul>
             <p style={{ fontSize: "16px", lineHeight: "1.5", color: "var(--ink2)", maxWidth: "760px" }}>
-              The AI models come from Thinking Machines, Alibaba's Qwen team and Google, the road data from Geofabrik,
-              and the books from Wikipedia's sister sites, iFixit, LibreTexts, Stack Exchange, the US Army, FEMA and
-              more. <a href={LICENSES}>Every source and its license</a>.
+              The AI models come from Thinking Machines, Meta and Google, the road data from Geofabrik, and the books
+              from Wikipedia's sister sites, iFixit, LibreTexts, Stack Exchange, the US Army, FEMA and more.{" "}
+              <a href={LICENSES}>Every source and its license</a>.
             </p>
           </div>
         </section>

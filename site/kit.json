@@ -162,12 +162,12 @@
       "note": "Default. Thinking Machines, Nov 2026. 26B params but only ~3.4B active per token, so fast. Reads photos. ~18 GB"
     },
     {
-      "id": "Qwen3.8-27B",
+      "id": "Muse-Glimmer-1.5-30B",
       "type": "hf",
-      "repo": "unsloth/Qwen3.8-27B-GGUF",
-      "files": ["*-UD-Q4_K_M.gguf", "mmproj-F16.gguf"],
+      "repo": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "files": ["*-UD-Q4_K_XL.gguf", "mmproj-*-Q8_0.gguf"],
       "priority": 2,
-      "note": "Second opinion: strong dense model from a different lab. Slower. Reads photos. ~17.5 GB"
+      "note": "Second opinion: strong dense model from a different lab (Meta, Dec 2026). Slower. Reads photos. ~17.8 GB"
     },
     {
       "id": "Gemma-4-26B-A4B",

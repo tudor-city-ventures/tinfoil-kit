@@ -291,6 +291,32 @@ const opts = {
   }
   check("AI HTTP errors surface with a status", aiErr && aiErr.status === 404, aiErr && aiErr.message.slice(0, 60));
 
+  // Muse Glimmer always thinks first, and that counts toward max_tokens: what Ask asks of each model
+  const asked = async (model) => {
+    const real = fetch,
+      sent = [],
+      o = { ...opts, aiBase: "http://127.0.0.1:18081", model };
+    globalThis.fetch = (url, req) => {
+      sent.push(JSON.parse(req.body));
+      return real(url, req);
+    };
+    try {
+      await Kit.makeQueries(o, "fever");
+      await Kit.streamChat(o, [{ role: "user", content: "Hi" }], () => {});
+      await Kit.mapAgent(o, "Tell me a story");
+    } finally {
+      globalThis.fetch = real;
+    }
+    return sent.map((b) => `${b.reasoning_effort} ${b.reasoning_budget_tokens} of ${b.max_tokens}`).join(", ");
+  };
+  const glimmer = await asked("Muse-Glimmer-1.5-30B"),
+    inkling = await asked("Inkling-2-Mini");
+  check(
+    "Ask has Muse Glimmer think briefly, with room left for the answer, and leaves the other models' thinking alone",
+    glimmer === "low 0 of 80, low 500 of 1500, low 500 of 1200" && !/low|\d of/.test(inkling),
+    glimmer + " | " + inkling,
+  );
+
   // an answer the network cut in the middle of a character (the mock cuts "½" between its two bytes)
   let streamed = "";
   await Kit.streamChat(

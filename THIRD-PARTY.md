@@ -7,7 +7,7 @@ The kit's own code is [MIT](LICENSE), and the phone app's is [GPL-3.0](mobile/LI
 | Model | Made by | License |
 | --- | --- | --- |
 | Inkling 2 Mini (default) | Thinking Machines | Apache 2.0, plus Thinking Machines' [Model Acceptable Use Policy](https://thinkingmachines.ai/model-acceptable-use-policy/), which binds anyone who downloads the weights |
-| Qwen3.8 27B | Alibaba (Qwen) | Apache 2.0 |
+| Muse Glimmer 1.5 | Meta | Apache 2.0, plus Meta's [Usage Policy](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/blob/main/USAGE_POLICY.md), which applies to anyone who uses it and says it isn't for anyone under 18 |
 | Gemma 4 26B-A4B, Gemma 4 12B, Gemma 4 E4B | Google | Apache 2.0 |
 
 The files come from ggml-org's and Unsloth's Hugging Face repos, which repackage the makers' weights.

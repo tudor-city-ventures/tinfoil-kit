@@ -172,6 +172,7 @@ kiwix-serve, pmtiles, Photon and GraphHopper have no passwords, so they stay on 
   2. kiwix full-text search runs across every book. Queries stay short because Xapian ANDs every word.
   3. The top articles are read and an answer streams back with `[n]` citations. "Done in" counts from the click, search included, so it compares with Search's.
   4. **Search** (and Ask the AI with the AI off) runs steps 2 and 3 on the question's own words and shows the passages in full, with no request to the AI: seconds, on little power. **Have the AI answer from these** hands those passages to step 3, with no second search.
+- **Thinking:** an AI's thinking counts toward the length Ask allows each reply. Muse Glimmer always thinks, at length, so Ask holds it to its lowest effort: none for the queries, and at most 500 tokens for an answer or a map question (`thinking`). AI chat leaves each model at its own setting.
 - **Map questions:**
   - `Kit.isMapQuestion` uses a deliberately strict regex. "How far should I stay from a downed power line" still goes to the library.
   - Map questions go to an AI tool-calling loop with the tools `search_places`, `find_nearby` and `get_directions`, and the results are drawn on the Map tab.
@@ -205,7 +206,7 @@ kiwix-serve, pmtiles, Photon and GraphHopper have no passwords, so they stay on 
 
 ## What kit.json holds
 
-- **Models:** `Inkling-2-Mini` (the default), `Qwen3.8-27B`, `Gemma-4-26B-A4B`, `Gemma-4-12B` (for 16 to 24 GB of memory) and `Gemma-4-E4B` (small and fast). llama.cpp's nightly builds are used (`llama_cpp_channel`), since its stable releases lag behind new models. Gemma 4's repos also have MTP drafts (`mtp-*.gguf`), which the kit doesn't download or load (see AI above); a kit that has them from before deletes them at its next full sync, as it does any file kit.json stops listing (`dropUnlisted`).
+- **Models:** `Inkling-2-Mini` (the default), `Muse-Glimmer-1.5-30B`, `Gemma-4-26B-A4B`, `Gemma-4-12B` (for 16 to 24 GB of memory) and `Gemma-4-E4B` (small and fast). llama.cpp's nightly builds are used (`llama_cpp_channel`), since its stable releases lag behind new models. Gemma 4's repos also have MTP drafts (`mtp-*.gguf`), and Muse Glimmer's a DFlash one (`dflash-*.gguf`), which the kit doesn't download or load (see AI above); a kit that has them from before deletes them at its next full sync, as it does any file kit.json stops listing (`dropUnlisted`).
 - **Library:** about 40 ZIM files, by priority: medical (WikiMed, MedlinePlus, CDC Travelers' Health, military medicine, LibreTexts medicine), preparedness (Ready.gov, Urban Prepper, Learning Self-Reliance, post-disaster, water treatment, food, knots), repair (iFixit, CD3WD, US Army publications, Stack Exchange sites), and reference (Wikipedia with images, about 127 GB in English, or a smaller size; Wiktionary, Wikibooks, Wikivoyage, Wikiversity, LibreTexts). Off by default: Survivor Library, Khan Academy, all of Project Gutenberg.
 - **Extras:** Ollama's installer (off by default).
 - **First sync:** from about 20 GB (just the essentials) to about 900 GB (everything); 270–310 GB for the recommended kit, depending on the AI models the computer runs and the map (`./kit estimate`). The weekly `refresh builder sizes` workflow lists any source that stops resolving.

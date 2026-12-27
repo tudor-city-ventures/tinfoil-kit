@@ -1586,7 +1586,7 @@ function HelpPanel({ go }) {
         <li>
           <b>AI chat</b>, under <b>More</b>, is a plain chat with the AI. It doesn&apos;t search your books or read your
           notes, so check anything important on Ask or in the Library. You can attach photos there, e.g. of a broken
-          part or a label. Use a model that reads photos (Inkling, Qwen, Gemma).
+          part or a label. Use a model that reads photos (Inkling, Muse Glimmer, Gemma).
         </li>
         <li>
           Pick a different <b>model</b> for a second opinion. <b>Gemma-4-E4B</b> is the small one: use it to save

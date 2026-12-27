@@ -53,8 +53,8 @@ loads, or **AI off**, and **Shared** while others can use it. Click it for more.
   because an AI said it was safe.
 - **Models**: pick from the list on the Ask page.
   - `Inkling-2-Mini` (default): fast, good quality, reads photos.
-  - `Qwen3.8-27B` and `Gemma-4-26B-A4B`: second and third opinions from other labs. Worth asking twice on anything
-    important.
+  - `Muse-Glimmer-1.5-30B` and `Gemma-4-26B-A4B`: second and third opinions from other labs. Worth asking twice on
+    anything important.
   - `Gemma-4-12B`: mid-size. On a laptop with 16 to 24 GB of memory the kit starts with it, because the bigger models
     don't fit.
   - `Gemma-4-E4B`: small. Use it to **save battery**. On an 8 GB laptop the kit starts with it.

@@ -18,7 +18,7 @@ GB = 1e9
 # What it is and why you'd want it. A source missing here falls back to its kit.json note.
 COPY = {
     "Inkling-2-Mini": ("Inkling 2 Mini", "The default AI. Fast, reads photos, built for 32 GB of memory."),
-    "Qwen3.8-27B": ("Qwen 3.8 27B", "A second opinion from a different lab. Slower, but strong."),
+    "Muse-Glimmer-1.5-30B": ("Muse Glimmer 1.5", "A second opinion from Meta. Slower, but strong. Reads photos."),
     "Gemma-4-26B-A4B": ("Gemma 4 26B", "A third opinion from Google. Quick and reads photos."),
     "Gemma-4-12B": ("Gemma 4 12B", "Mid-size, from Google. The AI for 16 to 24 GB laptops. Reads photos."),
     "Gemma-4-E4B": ("Gemma 4 E4B", "Small and light. The AI for 8 GB laptops, or to save battery."),
