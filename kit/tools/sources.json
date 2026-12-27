@@ -21,8 +21,8 @@
    "title": "Muse Glimmer 1.5",
    "why": "A second opinion from Meta. Slower, but strong. Reads photos.",
    "source": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "bytes": 17800000000,
-   "estimated": true,
+   "bytes": 17741571200,
+   "estimated": false,
    "presets": [
     "recommended",
     "everything"
@@ -74,7 +74,7 @@
    "title": "Offline maps",
    "why": "Street maps, address search and driving or walking directions for your region.",
    "source": "https://www.openstreetmap.org/",
-   "bytes": 17040019628,
+   "bytes": 17040151246,
    "estimated": false,
    "presets": [
     "essentials",
