@@ -2598,3 +2598,28 @@ func TestLocalGet(t *testing.T) {
 		t.Errorf("a server that never starts: %q, no error after %d requests", data, asked)
 	}
 }
+
+// A program goes in a copy as the version CURRENT names, even when state.json has another one that isn't there.
+func TestCopyProgramInUse(t *testing.T) {
+	dl := t.TempDir()
+	base := filepath.Join(dl, "bin", "llama.cpp-macos-arm64")
+	os.MkdirAll(filepath.Join(base, "b2"), 0o755)
+	os.WriteFile(filepath.Join(base, "b2", "llama-server"), []byte("x"), 0o755)
+	os.WriteFile(filepath.Join(base, "CURRENT"), []byte("b2\n"), 0o644)
+	rec := newObj("dest", "bin/llama.cpp-macos-arm64", "version", "b2", "current", "b3")
+	has := func() bool {
+		for _, f := range copyFiles(dl, rec) {
+			if f.to == "downloads/bin/llama.cpp-macos-arm64/b2/llama-server" {
+				return true
+			}
+		}
+		return false
+	}
+	if inUse(dl, rec) != "b2" || !has() {
+		t.Errorf("in use: %q, copied: %v", inUse(dl, rec), copyFiles(dl, rec))
+	}
+	os.RemoveAll(filepath.Join(base, "b2"))
+	if inUse(dl, rec) != "" || copyFiles(dl, rec) != nil {
+		t.Error("a program that's gone isn't copied")
+	}
+}

@@ -116,6 +116,19 @@ func leftover(name string) bool {
 	return strings.HasPrefix(name, "._") || contains(junk, name)
 }
 
+// inUse is the version of a program that the kit runs: the one its CURRENT file names, as Open Tinfoil Kit goes by, or
+// else the one state.json has. "" if neither is on the drive.
+func inUse(dl string, rec *obj) string {
+	base := filepath.Join(dl, filepath.FromSlash(pyStr(orEmpty(rec.get("dest")))))
+	named, _ := os.ReadFile(filepath.Join(base, "CURRENT"))
+	for _, v := range []string{strings.TrimSpace(string(named)), pyStr(orEmpty(rec.get("current")))} {
+		if v != "" && isDir(filepath.Join(base, safeName(v))) {
+			return safeName(v)
+		}
+	}
+	return ""
+}
+
 // copyFiles is what an item in state.json has on this drive: its files, or for a program the version in use and the
 // file that names it, or for the roads and the address database all they unpacked into. None if any of it is gone.
 func copyFiles(dl string, rec *obj) []copySrc {
@@ -126,7 +139,11 @@ func copyFiles(dl string, rec *obj) []copySrc {
 	var names []string
 	switch {
 	case truthy(rec.get("current")):
-		names = []string{"CURRENT", safeName(pyStr(rec.get("current")))}
+		v := inUse(dl, rec)
+		if v == "" {
+			return nil
+		}
+		names = []string{"CURRENT", v}
 	case rec.has("unpacked_size"):
 		entries, err := os.ReadDir(filepath.Join(dl, filepath.FromSlash(dest)))
 		if err != nil {
@@ -391,6 +408,9 @@ func copySpace(p string) (free, total int64) {
 	return diskUsage(p)
 }
 
+// copyMargin is the bytes a copy leaves free on a drive this big: for its notes, logs and page, and room to breathe.
+func copyMargin(total int64) int64 { return GB + total/100 }
+
 // fsName is a drive's format as people write it: a Mac says ExFAT, Linux exfat.
 func fsName(format string) string {
 	if strings.EqualFold(format, "exfat") {
@@ -433,7 +453,7 @@ func copyDrives(root string) []*copyDrive {
 		if c.partial {
 			have += dirBytes(partial)
 		}
-		margin := GB + total/100 // the copy's notes, logs and page, and room to breathe
+		margin := copyMargin(total)
 		c.room, c.erasedRoom = max(0, free+have-margin), max(0, total-300_000_000-margin)
 		switch c.mustErase = copyFormatProblem(c.format); {
 		case c.mustErase != "":
@@ -1289,6 +1309,10 @@ func copyData(root string, cfg *obj, work string, ch *copyChoice, c *copier, d *
 			set = append(set, [2]any{k, false})
 		}
 	}
+	// A copy fills its drive further than sync does, and has to be able to bring itself up to date.
+	if gb := copyMargin(d.total) / GB; floatOr(cfg.child("settings").getOr("keep_free_gb", 25), 25) > float64(gb) {
+		set = append(set, [2]any{"keep_free_gb", gb})
+	}
 	if def := pyStr(cfg.child("settings").get("default_model")); len(models) > 0 && !contains(models, def) {
 		set = append(set, [2]any{"default_model", models[0]})
 	}
@@ -1310,6 +1334,10 @@ func copyData(root string, cfg *obj, work string, ch *copyChoice, c *copier, d *
 		if in[k] {
 			rec := cloneObj(items.child(k))
 			if truthy(rec.get("current")) { // just the version in use goes
+				if v := inUse(dlDir(root), rec); v != safeName(pyStr(rec.get("current"))) {
+					rec.set("version", v)
+					rec.set("current", v)
+				}
 				rec.set("versions", []any{rec.get("current")})
 			}
 			stateItems(state).set(k, rec)

@@ -31,6 +31,13 @@ fail() {
   echo "FAIL: $*"
   FAILS=$((FAILS + 1))
 }
+eject() { # DISK: macOS can keep one busy for a while (Spotlight, mostly)
+  for _ in 1 2 3 4 5 6; do
+    hdiutil detach "$1" > /dev/null 2>&1 && return
+    sleep 5
+  done
+  hdiutil detach -force "$1"
+}
 step() {
   echo
   echo "=== $*"
@@ -357,13 +364,13 @@ mac() {
   screencapture -x "$SHOTS/mac-copy.png" 2> /dev/null
   stop_kit
   cp -R "$copied/data/logs" "$L/mac-copy-logs" 2> /dev/null
-  hdiutil detach "$cdisk" > /dev/null || hdiutil detach -force "$cdisk" || fail "eject LITTLE"
+  eject "$cdisk" || fail "eject LITTLE"
 
   step "using it from Finder leaves ._ files beside books and models; then eject"
   for f in "$kit"/downloads/library/*.zim "$kit"/downloads/models/*/*.gguf; do xattr -w org.tinfoilkit.opened 1 "$f"; done
   stop_kit
   cp -R "$kit/data/logs" "$L/mac-drive-logs" 2> /dev/null
-  hdiutil detach "$disk" || hdiutil detach -force "$disk" || fail "eject"
+  eject "$disk" || fail "eject"
   python3 "$TESTS/drive.py" vhd "$img" && mv "$img" "$W/drive.vhd" # a VHD, so Windows can mount it
 
   step "the app, with that drive unplugged: it asks for it. Set Up a New Kit copies the kit out of the app and"

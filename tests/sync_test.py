@@ -3750,6 +3750,7 @@ http.server.ThreadingHTTPServer(("127.0.0.1", port), H).serve_forever()
     for zim, size in {**books, "wikipedia_en_all_maxi": 4 * 10**9}.items():
         files(f"library/{zim}", "library", {f"{zim}_2026-11.zim": os.urandom(size) if size < 10**9 else size})
     (big / "downloads" / "library" / "crafts_en_2026-12.zim.partial").write_bytes(b"a newer one, partway")
+    items["runtimes/llama.cpp-macos-arm64"]["current"] = "2.0"  # a record that disagrees with CURRENT: CURRENT wins
     (big / "data" / ".kit").mkdir(parents=True)
     (big / "data" / ".kit" / "state.json").write_text(json.dumps({"last_sync": "2026-11-20T10:00:00Z", "items": items}))
     (big / "data" / "kit.json").write_text(
@@ -3870,6 +3871,8 @@ http.server.ThreadingHTTPServer(("127.0.0.1", port), H).serve_forever()
         and c["settings"]["default_model"] == "Small"
         and c["settings"]["share_on_network"] is False
         and c["settings"]["picked"] is True
+        and c["settings"]["keep_free_gb"] == 1  # so it can still update itself on a drive this small
+        and state_copy["items"]["runtimes/llama.cpp-macos-arm64"]["current"] == "1.0"
         and sorted(state_copy.get("items", {}))
         == [
             "library/medicine_en_all",
