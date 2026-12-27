@@ -69,6 +69,10 @@ def new_kit(root):
     """A kit folder: the code in app/ with the standard list (app/kit.json), and data/ for the person's kit.json. No
     builder's list (tools/sources.json): a test that needs one writes its own."""
     shutil.copytree(CODE / "tools", root / "app" / "tools", ignore=shutil.ignore_patterns("sources.json"))
+    regions = root / "app" / "tools" / "regions.json"  # with sizes for Wikipedia that the weekly refresh can't change
+    listed = json.loads(regions.read_text(encoding="utf-8"))
+    listed["languages"]["en"]["sizes"].update(top_mini=297, top_nopic=2746, top_maxi=6991, all_maxi=127418)
+    regions.write_text(json.dumps(listed), encoding="utf-8")
     shutil.copy(CODE / "kit.json", root / "app" / "kit.json")
     (root / "data").mkdir(parents=True, exist_ok=True)
     return root
