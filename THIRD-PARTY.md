@@ -22,7 +22,7 @@ The files come from ggml-org's and Unsloth's Hugging Face repos, which repackage
 - Ready.gov, CDC Travelers' Health, US Army publications and the military medicine manuals: US government works, generally public domain.
 - MedlinePlus: the National Library of Medicine's own pages are US government works. Its medical encyclopedia (A.D.A.M.) and drug information (from ASHP) are copyrighted and licensed to it: free to read, not to republish.
 - Project Gutenberg (off by default): public domain in the US. "Project Gutenberg" is a trademark with its own rules for redistribution.
-- Urban Prepper, Survivor Library, CD3WD, the Learning Self-Reliance videos and the collections of field medicine, post-disaster, water, food and knots guides belong to their authors, under mixed terms. Treat them as free to read, not free to republish.
+- Survivor Library, CD3WD, the Learning Self-Reliance videos and the collections of field medicine, post-disaster, water, food and knots guides belong to their authors, under mixed terms. Treat them as free to read, not free to republish.
 
 ## Maps
 

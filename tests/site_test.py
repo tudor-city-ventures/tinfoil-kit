@@ -578,7 +578,6 @@ with sync_playwright() as p:
                     "zimgit-water_en",
                     "zimgit-food-preparation_en",
                     "zimgit-knots_en",
-                    "urban-prepper_en_all",
                     "lrnselfreliance_en_all",
                 }
                 and all(re.match(r"https?://[a-z0-9.-]+\.[a-z]+/", s["source"]) for s in sources if s["source"])

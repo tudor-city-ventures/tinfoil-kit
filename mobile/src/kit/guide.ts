@@ -187,15 +187,6 @@ export const INFO: Record<string, Info> = {
     by: "FEMA, the US Federal Emergency Management Agency",
     who: "FEMA leads the US government's response to disasters. Ready.gov is its guide to getting ready for them, and getting through them.",
   },
-  "urban-prepper_en_all": {
-    topics: ["shelter", "water", "food"],
-    about: "Getting through an emergency in a city: water, food, gear, and staying put or leaving.",
-    why: "Most advice assumes land and a garage. This is for apartments and city streets.",
-    inside: ["Staying put or leaving", "Water and food in an apartment", "Gear for a city"],
-    asks: ["Should I stay home or leave?", "How much water should I store?"],
-    by: "Urban Prepper",
-    who: "Urban Prepper is a YouTube channel on getting ready for emergencies in a city, running since 2013. It's one person's experience, not an agency's advice, so check what matters against FEMA's guides.",
-  },
   lrnselfreliance_en_all: {
     topics: ["food", "power"],
     about: "Videos on homesteading, beekeeping and getting ready for emergencies.",
@@ -463,8 +454,8 @@ export const PACKS: Pack[] = [
     id: "survival",
     icon: "shelter",
     title: "Emergency and survival guides",
-    text: "FEMA's guides to every kind of disaster, the US Army's field manuals, and getting through it in a city or outdoors.",
-    books: ["ready.gov_en_all", "urban-prepper_en_all", "armypubs_en_all", "outdoors.stackexchange.com_en_all"],
+    text: "FEMA's guides to every kind of disaster, the US Army's field manuals, and getting by outdoors.",
+    books: ["ready.gov_en_all", "armypubs_en_all", "outdoors.stackexchange.com_en_all"],
   },
   {
     id: "food",

@@ -36,7 +36,6 @@ COPY = {
     "zimgit-food-preparation_en": ("Food preparation", "Storing, preserving and cooking food without power."),
     "zimgit-knots_en": ("Knots", "Illustrated knots for rope, tarps and rescue."),
     "ready.gov_en_all": ("Ready.gov", "FEMA's guides for every kind of emergency."),
-    "urban-prepper_en_all": ("Urban Prepper", "Getting through an emergency in a city."),
     "lrnselfreliance_en_all": (
         "Learning Self-Reliance",
         "Videos on homesteading, beekeeping and getting ready for emergencies.",
@@ -94,7 +93,7 @@ COPY = {
 # Where each item comes from, which the builder links so people can see what it is. Models link their Hugging Face
 # repo, LibreTexts its library, and a name that starts with a site's address that site; the rest are here. Kiwix put
 # the field medicine, post-disaster, water, food and knots collections together itself, so they have no page to link,
-# and Urban Prepper and Learning Self-Reliance have none we could confirm.
+# and Learning Self-Reliance has none we could confirm.
 SOURCES = {
     "maps": "https://www.openstreetmap.org/",
     "mdwiki_en_all_maxi": "https://mdwiki.org/",

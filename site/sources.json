@@ -232,20 +232,6 @@
    ]
   },
   {
-   "id": "urban-prepper_en_all",
-   "group": "Preparedness",
-   "title": "Urban Prepper",
-   "why": "Getting through an emergency in a city.",
-   "source": null,
-   "bytes": 2200000000,
-   "estimated": true,
-   "presets": [
-    "recommended",
-    "no-ai",
-    "everything"
-   ]
-  },
-  {
    "id": "lrnselfreliance_en_all",
    "group": "Preparedness",
    "title": "Learning Self-Reliance",

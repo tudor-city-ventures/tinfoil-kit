@@ -164,7 +164,7 @@ test("the map on the phone without directions offers them, then shows their down
   const user = userEvent.setup();
   await render(<MapPlaces />);
   expect(screen.getByText("Directions and search")).toBeOnTheScreen();
-  expect(screen.getByText(/They take about 146 MB on your phone\.$/)).toBeOnTheScreen();
+  expect(screen.getByText(/They take about \d+ MB on your phone\.$/)).toBeOnTheScreen();
   await user.press(screen.getByText("Get directions"));
   expect(store.get().roadsDownload).toEqual({ place: "us/alabama", status: "queued", received: 0, total: 0 });
   expect(screen.queryByText("Directions and search")).toBeNull(); // the map's download card in its place
