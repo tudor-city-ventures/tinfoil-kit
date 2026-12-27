@@ -129,7 +129,7 @@ Both launchers run `./kit open`, which starts the servers, prints what it's doin
 - **Staying awake:** `caffeinate` on a Mac, `systemd-inhibit` on Linux, `SetThreadExecutionState` on Windows (while sharing).
 - **First model:** the default, unless its files take more than 60% of memory; then the biggest model that fits, else the smallest. `--model=NAME` overrides. `KIT_MEMORY_MB` fakes the memory size for tests.
 - **Ports:** a server already on a port counts as the kit's only if it answers like one (the page's title, or `/v1/models` JSON). Otherwise the library or AI starts on the next free port, and the page's address carries it. Map ports are baked into the page at sync time, so they don't move.
-- **Library on ::1:** kiwix-serve 3.8 refuses 127.0.0.1 when the loopback has a second IPv4 address (libkiwix keeps only the last one of each interface). The launcher then starts it on ::1 and forwards 127.0.0.1 to it.
+- **Library on ::1:** kiwix-serve 3.8 refuses 127.0.0.1 when the loopback has a second IPv4 address (libkiwix keeps only the last one of each interface). The launcher then starts it on ::1 and forwards 127.0.0.1 to it. kiwix-serve 4.0 takes 127.0.0.1, but a kit keeps the build it has until its next sync.
 
 ## Sharing and home servers
 

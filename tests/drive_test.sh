@@ -286,18 +286,18 @@ mac() {
   grep -E "^(FAIL|\(video only)" "$L/mac_ui.log"
   tail -1 "$L/mac_ui.log"
 
-  step "a second address on this Mac's loopback: kiwix-serve keeps only the last one, so it says 127.0.0.1 \"is not"
-  echo "available on this system\". Double-click Open Tinfoil Kit.command: the library listens on ::1, and the"
-  echo "kit's own program forwards 127.0.0.1 to it"
+  step "a second address on this Mac's loopback. kiwix-serve 3.8 keeps only the last one, so it says 127.0.0.1 \"is not"
+  echo "available on this system\", and the kit runs the library on ::1 and forwards 127.0.0.1 to it. 4.0 takes 127.0.0.1"
+  echo "itself. Double-click Open Tinfoil Kit.command: it works either way"
   stop_kit
   sudo ifconfig lo0 alias 127.0.0.2 up
   open "$kit/Open Tinfoil Kit.command"
   python3 "$TESTS/drive.py" check 8888 8080 || {
-    fail "the kit with its library on ::1"
+    fail "the kit with a second address on the loopback"
     kit_logs "$kit" kiwix-serve.log
   }
-  grep -q "not available on this system: 127.0.0.1" "$kit/data/logs/kiwix-serve.log" ||
-    fail "kiwix-serve took 127.0.0.1 anyway, so this didn't test the way around it"
+  grep -q "not available on this system: 127.0.0.1" "$kit/data/logs/kiwix-serve.log" &&
+    echo "(kiwix-serve wouldn't take 127.0.0.1, so the kit forwarded it)"
   stop_kit
   sudo ifconfig lo0 -alias 127.0.0.2
 
