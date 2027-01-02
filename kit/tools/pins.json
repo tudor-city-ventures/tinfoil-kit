@@ -8,8 +8,8 @@
   "version": "028c18f713baecad011301ff7a69acc39bcc2ae7"
  },
  "graphhopper": {
-  "version": "11.1",
-  "sha256": "8462f758d9ea49edaded557cec5c687a0a24f004ec371cd4daaeb0534824ea33"
+  "version": "11.3",
+  "sha256": "64a4534a14d129e88e7503954a04e4ebe058057b5cab1814b6d4cb77f30cfca8"
  },
  "java-linux-x64": {
   "version": "jdk-21.0.13.1+2",
@@ -36,16 +36,16 @@
   "sha256": "cb825b9207b59932787901fed21f9dae3af0aaef98e61d3dfba27d8f98bad168"
  },
  "llama.cpp-linux-x64": {
-  "version": "b13721",
-  "sha256": "ccf4c5691d82352832cb7db4f019e2dac875ad92654ce5b706ad89db42bb3e01"
+  "version": "b13914",
+  "sha256": "a0717139fb647f5041707eba83406825529814c2ee93473628045b2125636c14"
  },
  "llama.cpp-macos-arm64": {
-  "version": "b13721",
-  "sha256": "0eda63d9a9d1753cde83c7441f32f4dab3d63b7834a1c58cfa5655a7eebfeb3b"
+  "version": "b13914",
+  "sha256": "42f74d9d812241e3c9231d8b43eaf3cc97be9f239aec67caf1782875cd3281b5"
  },
  "llama.cpp-windows-x64": {
-  "version": "b13721",
-  "sha256": "3f70ff3e095674ff18579206c09eaf1a19f662b59fdea535fca6d7a589bdc2f5"
+  "version": "b13914",
+  "sha256": "e475632b72661c07fceb8babbda8baec6c5b25afc00ae995bc15df832c949081"
  },
  "maplibre-gl": {
   "version": "5.24.2",
