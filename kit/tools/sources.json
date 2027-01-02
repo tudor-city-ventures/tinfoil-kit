@@ -74,7 +74,7 @@
    "title": "Offline maps",
    "why": "Street maps, address search and driving or walking directions for your region.",
    "source": "https://www.openstreetmap.org/",
-   "bytes": 17040151246,
+   "bytes": 16997227695,
    "estimated": false,
    "presets": [
     "essentials",
@@ -89,7 +89,7 @@
    "title": "WikiMed",
    "why": "A medical encyclopedia: conditions, drugs, procedures.",
    "source": "https://mdwiki.org/",
-   "bytes": 2302838768,
+   "bytes": 2347321345,
    "estimated": false,
    "presets": [
     "essentials",
@@ -323,7 +323,7 @@
    "title": "Wikipedia, with images",
    "why": "All of English Wikipedia. The reference for nearly any question.",
    "source": "https://en.wikipedia.org/",
-   "bytes": 127418087648,
+   "bytes": 129997918840,
    "estimated": false,
    "presets": [
     "essentials",
